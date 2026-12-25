@@ -39,45 +39,52 @@ Use three backticks before and after your commands.
 
 
 ## 2. Step-by-step: Create your personal repository and file
-### Step 1 — Create a repository on GitHub
-1. Open GitHub and sign in to your account.
-2. Click the + icon in the top-right corner and select New repository.
-3. Enter a repository name, for example DevSecOps-Learning.
-4. Add a description, such as My DevSecOps notes, Linux commands, Docker setup, and hands-on labs.
-5. Choose Public if you want others to read your notes, or Private if you want to keep them private.
-6. Select Add a README file, then click Create repository.
-### Step 2 — Create a Markdown file
-1. Open your newly created repository.
-2. Click Add file → Create new file.
-3. In the filename box, enter Docker-Setup.md. The .md extension means Markdown.
-4. In the large editor below, type or paste the Markdown content shown in the next section.
-## Step 3 — Write the content with large headings and smaller text
-Copy the following example into the GitHub editor. This uses the same formatting technique as the screenshot.
+ ### Step 1 — Create a repository on GitHub
+ 1. Open GitHub and sign in to your account.
+ 2. Click the + icon in the top-right corner and select New repository.
+ 3. Enter a repository name, for example DevSecOps-Learning.
+ 4. Add a description, such as My DevSecOps notes, Linux commands, Docker setup, and hands-on labs.
+ 5. Choose Public if you want others to read your notes, or Private if you want to keep them private.
+ 6. Select Add a README file, then click Create repository.
+ ### Step 2 — Create a Markdown file
+ 1. Open your newly created repository.
+ 2. Click Add file → Create new file.
+ 3. In the filename box, enter Docker-Setup.md. The .md extension means Markdown.
+ 4. In the large editor below, type or paste the Markdown content shown in the next section.
+ ### Step 3 — Write the content with large headings and smaller text
+ Copy the following example into the GitHub editor. This uses the same formatting technique as the screenshot.
+ 
+ **Note:** These commands are for Amazon Linux versions that support yum. On newer Amazon Linux versions, use the appropriate package manager and installation instructions for your OS. Docker installation prerequisites can vary by version.
+ 
+ ### Step 4 — Preview the formatting
+ Above the editor, click **Preview.**
+ 
+ You should see:
+ - **Step 1** as a large heading.
+ - The numbered instructions in normal-sized text.
+ - **Step 2, Step 3, and later steps** as section headings.
+ - Commands inside separate shaded code blocks, with a copy button.
+ - A checklist for your practice tasks.
+ This is how GitHub converts Markdown into the formatted document shown in your screenshot. 
+ 
+ This site was built using [GitHub Pages](https://github.com/sivakumargs).
+ 
+ GitHub Docs+1
+  : [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+  , [Creating new files](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files)
+ 
+ ### Step 5 — Save the file in your repository
+ Once you are satisfied with the Preview:
+ 1. Click **Commit changes….**
+ 2. Enter a commit message, for example: Add Docker setup documentation.
+ 3. Select the option to commit directly to the main branch, if shown.
+ 4. Click **Commit changes** to save the file.
+ Your file is now stored in your repository. When you open Docker-Setup.md later, GitHub will display the formatted version by default. 
+ GitHub Docs+1
 
-**Note:** These commands are for Amazon Linux versions that support yum. On newer Amazon Linux versions, use the appropriate package manager and installation instructions for your OS. Docker installation prerequisites can vary by version.
-
-## Step 4 — Preview the formatting
-Above the editor, click **Preview.**
-
-You should see:
-- **Step 1** as a large heading.
-- The numbered instructions in normal-sized text.
-- **Step 2, Step 3, and later steps** as section headings.
-- Commands inside separate shaded code blocks, with a copy button.
-- A checklist for your practice tasks.
-This is how GitHub converts Markdown into the formatted document shown in your screenshot. 
-
-This site was built using [GitHub Pages](https://github.com/sivakumargs).
-
+## 3. How to create folders like docs, cheatsheets, and labs
+You can create folders directly from the Create new file screen. GitHub creates a folder when you include / in the filename. 
 GitHub Docs+1
- : [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
- , [Creating new files](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files)
 
-## Step 5 — Save the file in your repository
-Once you are satisfied with the Preview:
-1. Click **Commit changes….**
-2. Enter a commit message, for example: Add Docker setup documentation.
-3. Select the option to commit directly to the main branch, if shown.
-4. Click **Commit changes** to save the file.
-Your file is now stored in your repository. When you open Docker-Setup.md later, GitHub will display the formatted version by default. 
-GitHub Docs+1
+
+For example, enter these paths in the filename box:
