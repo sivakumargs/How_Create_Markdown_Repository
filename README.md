@@ -5,37 +5,103 @@ The key idea is that you don't need to manually increase the heading size or dec
 
 For your DevSecOps repository, you can create files such as **Docker-Setup.md, Linux-Commands.md, Jenkins-Setup.md, and Kubernetes-Setup.md,** with large Step 1, Step 2, Step 3 headings and smaller text underneath.
 
-1. Understand how the screenshot is formatted
-H1
 
-Large heading
+# 1. Understand how the screenshot is formatted
 
-Use # before the heading.
+### H1 – Large heading
 
-Example: # Step 1: Setup Linux VM
+Use `#` before the heading.
 
+Example: `# Step 1: Setup Linux VM`
 
-H2
+---
 
-Medium heading
+### H2 – Medium heading
 
-Use ## before the heading.
+Use `##` before the heading.
 
-Example: ## Step 2: Install Docker
+Example: `## Step 2: Install Docker`
 
+---
 
-Aa
-
-Normal, smaller text
+### Aa – Normal, smaller text
 
 Write ordinary text without heading symbols.
 
 Example: Create a Linux VM and connect using SSH.
 
+---
 
-Command block
+### Command block
 
 Use three backticks before and after your commands.
+
+Example:
+
+```bash
+sudo apt update
+sudo apt upgrade -y
+sudo apt install docker.io -y
+```
+
+---
+
+### Inline code
+
+Use single backticks around commands or code.
+
+Example: `docker --version`
+
+---
+
+### Bullet points
+
+Use `-` before each item.
+
+Example:
+
+- Install Linux
+- Configure SSH
+- Install Docker
+
+---
+
+### Numbered list
+
+Use numbers before each item.
+
+Example:
+
+1. Create an EC2 instance.
+2. Connect using SSH.
+3. Install Docker.
+
+---
+
+### Bold text
+
+Use `**` before and after the text.
+
+Example: **Important Note**
+
+---
+
+### Links
+
+Use `[Link Text](URL)` format.
+
+Example: [Docker Official Documentation](https://docs.docker.com/)
+
+---
+
+### Horizontal separator
+
+Use three hyphens.
+
+Example:
+
+---
+
 
 
 ## 2. Step-by-step: Create your personal repository and file
@@ -53,7 +119,61 @@ Use three backticks before and after your commands.
  4. In the large editor below, type or paste the Markdown content shown in the next section.
  ### Step 3 — Write the content with large headings and smaller text
  Copy the following example into the GitHub editor. This uses the same formatting technique as the screenshot.
- 
+
+ ```
+    # Step 1: Setup Linux VM (Amazon Linux AMI)
+    
+    1. Login to your AWS Cloud account.
+    2. Create a Linux VM and connect to it using MobaXterm or SSH.
+    
+    ## Step 2: Install Docker in Amazon Linux VM
+    
+    Run the following commands:
+    
+    ```bash
+    sudo yum update -y
+    sudo yum install docker -y
+    sudo systemctl start docker
+    ```
+    
+    Enable Docker to start automatically:
+    
+    ```bash
+    sudo systemctl enable docker
+    ```
+    
+    Verify the Docker installation:
+    
+    ```bash
+    docker --version
+    sudo systemctl status docker
+    ```
+    
+    ## Step 3: Verify Docker Installation
+    
+    Run a test container:
+    
+    ```bash
+    sudo docker run hello-world
+    ```
+    
+    If Docker is installed and running correctly, the command should display a confirmation message.
+    
+    ## Step 4: Important Notes
+    
+    - Keep your Linux system updated.
+    - Avoid sharing SSH private keys.
+    - Use least-privilege permissions.
+    - Never commit passwords, private keys, or AWS credentials to GitHub.
+    
+    ## Step 5: Practice Task
+    
+    - [ ] Create an Amazon Linux VM.
+    - [ ] Install Docker.
+    - [ ] Start and enable the Docker service.
+    - [ ] Verify Docker using the hello-world container.
+
+ ```
  **Note:** These commands are for Amazon Linux versions that support yum. On newer Amazon Linux versions, use the appropriate package manager and installation instructions for your OS. Docker installation prerequisites can vary by version.
  
  ### Step 4 — Preview the formatting
@@ -143,4 +263,45 @@ Keep this table handy when writing any DevSecOps documentation.
 | `- [ ] Practice task` | - [ ] Unchecked checkbox |
 
 
+## 5. What your completed repository can look like
 
+```text
+📁 DevSecOps-Learning
+│
+├── 📄 README.md
+│
+├── 📁 docs/
+│   ├── 📄 Docker-Setup.md
+│   ├── 📄 Jenkins-Setup.md
+│   └── 📄 Kubernetes-Setup.md
+│
+├── 📁 cheatsheets/
+│   ├── 📄 Linux-Commands.md
+│   └── 📄 Git-Commands.md
+│
+└── 📁 labs/
+    ├── 📄 Docker-Practice.md
+    └── 📄 Linux-Permissions-Lab.md
+```
+---
+
+```
+DevSecOps-Learning/
+│
+├── README.md
+│
+├── docs/
+│   ├── Docker-Setup.md
+│   ├── Jenkins-Setup.md
+│   └── Kubernetes-Setup.md
+│
+├── cheatsheets/
+│   ├── Linux-Commands.md
+│   └── Git-Commands.md
+│
+└── labs/
+    ├── Docker-Practice.md
+    └── Linux-Permissions-Lab.md
+```
+**NOTE:**
+My recommendation: create the repository on GitHub first, then create your Markdown files directly in the browser while learning. Later, you can clone the repository to your local computer and edit the same files using VS Code.
