@@ -71,3 +71,4 @@ This site was built using [GitHub Pages](https://pages.github.com/).
 
 GitHub Docs+1
  : [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+, [Creating new files](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files)
