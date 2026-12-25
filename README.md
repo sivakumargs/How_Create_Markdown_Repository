@@ -67,4 +67,7 @@ You should see:
 - A checklist for your practice tasks.
 This is how GitHub converts Markdown into the formatted document shown in your screenshot. 
 
+This site was built using [GitHub Pages](https://pages.github.com/).
+
 GitHub Docs+1
+ : [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
