@@ -55,3 +55,16 @@ Use three backticks before and after your commands.
 Copy the following example into the GitHub editor. This uses the same formatting technique as the screenshot.
 
 **Note:** These commands are for Amazon Linux versions that support yum. On newer Amazon Linux versions, use the appropriate package manager and installation instructions for your OS. Docker installation prerequisites can vary by version.
+
+## Step 4 — Preview the formatting
+Above the editor, click **Preview.**
+
+You should see:
+- **Step 1** as a large heading.
+- The numbered instructions in normal-sized text.
+- **Step 2, Step 3, and later steps** as section headings.
+- Commands inside separate shaded code blocks, with a copy button.
+- A checklist for your practice tasks.
+This is how GitHub converts Markdown into the formatted document shown in your screenshot. 
+
+GitHub Docs+1
