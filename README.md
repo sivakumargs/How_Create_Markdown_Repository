@@ -305,3 +305,6 @@ DevSecOps-Learning/
 ```
 **NOTE:**
 My recommendation: create the repository on GitHub first, then create your Markdown files directly in the browser while learning. Later, you can clone the repository to your local computer and edit the same files using VS Code.
+
+
+For further reference, see the official GitHub guides: [Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) and [creating files](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files).
