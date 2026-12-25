@@ -98,9 +98,7 @@ For example, enter these paths in the filename box:
 | 📂 `cheatsheets/Linux-Commands.md` | Quick Linux command references |
 | 📂 `labs/Docker-Practice.md` | Hands-on exercises and practice tasks |
 
-
-
-
+### You can also use headings and descriptions instead of a table.
 
 ## 📁 Project Documentation
 
@@ -119,3 +117,30 @@ Quick Linux command references
 📂 **`labs/Docker-Practice.md`**
 
 Hands-on exercises and practice tasks
+
+---
+
+Repeat the same process for each file:
+ 1. Open your repository.
+ 2. Click **Add file → Create new file.**
+ 3. Enter the desired path, including the folder name and /.
+ 4. Add your Markdown content.
+ 5. Preview and commit the changes.
+**Important:** Git does not track empty folders on their own. Create a file inside each folder to make it appear in your repository.
+
+## 4. Markdown heading cheat sheet
+Keep this table handy when writing any DevSecOps documentation.
+
+| **What you type** | **What GitHub displays** |
+|---|---|
+| `# Step 1: Setup` | <h1>Largest heading</h1> |
+| `## Step 2: Install` | **Medium heading** |
+| `### Step 2.1: Configure` | *Smaller heading* |
+| `Normal text here.` | Regular text |
+| `**Important note**` | **Bold text** |
+| `` `docker --version` `` | `docker --version` |
+| Three backticks around commands | Separate code block |
+| `- [ ] Practice task` | - [ ] Unchecked checkbox |
+
+
+
