@@ -72,3 +72,12 @@ This site was built using [GitHub Pages](https://github.com/sivakumargs).
 GitHub Docs+1
  : [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
  , [Creating new files](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files)
+
+## Step 5 — Save the file in your repository
+Once you are satisfied with the Preview:
+1. Click **Commit changes….**
+2. Enter a commit message, for example: Add Docker setup documentation.
+3. Select the option to commit directly to the main branch, if shown.
+4. Click **Commit changes** to save the file.
+Your file is now stored in your repository. When you open Docker-Setup.md later, GitHub will display the formatted version by default. 
+GitHub Docs+1
